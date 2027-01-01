@@ -103,17 +103,17 @@ document.addEventListener('DOMContentLoaded',()=>{const card=document.querySelec
 <header class="site-header">
  <a class="brand" href="#home" aria-label="GRNZ home"><img src="logo.webp" alt="GRNZ gold logo"><span><strong>GRNZ</strong><small>GO GREENS · GROW GREENS</small></span></a>
  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
- <nav class="nav"><a class="active" href="#home">Home</a><div class="shop-menu"><a href="#microgreens" class="shop-toggle">Shop <span aria-hidden="true">⌄</span></a><div class="shop-dropdown"><a href="#microgreens">Microgreens</a><a href="#dehydrated-vegetables">Dehydrated Lemon &amp; Pudina</a></div></div><a href="shipping.html">Shipping</a><a href="#account" id="accountLink">My Account</a></nav>
+ <nav class="nav"><a class="active" href="#home">Home</a><div class="shop-menu"><a href="#microgreens" class="shop-toggle">Shop <span aria-hidden="true">⌄</span></a><div class="shop-dropdown"><a href="#microgreens">Fresh Microgreens</a><a href="#healthy-drinks">Healthy Drinks &amp; Mixes</a><a href="#dehydrated-vegetables">Dehydrated Lemon &amp; Pudina</a></div></div><a href="shipping.html">Shipping</a><a href="#account" id="accountLink">My Account</a></nav>
  <button class="cart-trigger icon-cart" id="cartTrigger" type="button" aria-label="Open shopping cart"><span aria-hidden="true">♙</span><b class="cart-count-badge" id="cartCount">0</b></button><button class="search-trigger" id="searchTrigger" type="button" aria-label="Search products">⌕</button>
 </header>
 <div class="product-search" id="productSearch" hidden><input id="productSearchInput" type="search" placeholder="Search products…" aria-label="Search products"></div>
 <main>
-<section class="hero hero-banner-section" id="home" aria-label="Go Greens, Grow Greens" style="background-image:linear-gradient(90deg,rgba(255,255,255,.90),rgba(255,255,255,.18)),url('images/banner.webp');background-size:cover;background-position:center;">
+<section class="hero hero-banner-section" id="home" aria-label="Go Greens, Grow Greens" style="background:linear-gradient(135deg,#f7f8ec 0%,#e8f1dc 55%,#fffaf0 100%);">
  <div class="hero-copy">
    <p class="eyebrow">FRESH · LOCAL · FULL OF LIFE</p>
    <h1>Go Greens.<br><em>Grow Greens.</em></h1>
    <p class="tagline">Small leaves. Big freshness.</p>
-   <p class="hero-description">Bring home fresh microgreens and dehydrated lemon and pudina from GRNZ.</p>
+   <p class="hero-description">Bring home fresh microgreens, nourishing drinks and dehydrated ingredients from GRNZ.</p>
    <div class="hero-actions"><a class="button" href="#microgreens">Shop microgreens</a><a class="text-link" href="#dehydrated-vegetables">Explore dehydrated range →</a></div>
    <div class="hero-pills"><span>🌱 Freshly grown</span><span>🌿 Fresh &amp; nourishing</span><span>🚚 Ask about delivery</span></div>
  </div>
@@ -137,6 +137,22 @@ document.addEventListener('DOMContentLoaded',()=>{const card=document.querySelec
 
 
 
+
+
+<section class="healthy-drinks section" id="healthy-drinks">
+ <div class="section-heading">
+  <p class="eyebrow">A LITTLE GOODNESS IN EVERY SERVING</p>
+  <h2>Healthy Drinks &amp; Nutrition Mixes</h2>
+  <p>Simple blends made with fruits, greens and wholesome ingredients. Ask us about ingredients and availability.</p>
+ </div>
+ <div class="healthy-drinks-grid">
+  <article class="drink-card"><img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=85" alt="Fresh ABC juice made with apple, beetroot and carrot" loading="lazy"><div><h3>ABC Juice</h3><p>A refreshing apple, beetroot and carrot blend.</p><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20I%27m%20interested%20in%20ABC%20Juice." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+  <article class="drink-card"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Daily nutrition mix ingredients" loading="lazy"><div><h3>Daily Nutrition Mix</h3><p>A convenient everyday blend. Ask for the ingredient list.</p><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20please%20share%20details%20of%20the%20Daily%20Nutrition%20Mix." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+  <article class="drink-card"><img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=85" alt="Colourful antioxidant-rich fruits and vegetables" loading="lazy"><div><h3>Antioxidant Mix</h3><p>A colourful fruit and plant-based mix.</p><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20please%20share%20details%20of%20the%20Antioxidant%20Mix." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+  <article class="drink-card"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85" alt="Fresh green wellness ingredients" loading="lazy"><div><h3>Green Wellness Mix</h3><p>A green blend featuring plant-based ingredients.</p><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20please%20share%20details%20of%20the%20Green%20Wellness%20Mix." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+  <article class="drink-card"><img src="https://images.unsplash.com/photo-1505576399274-565b52d4ac71?auto=format&fit=crop&w=900&q=85" alt="Assorted nuts and seeds for a nuts mix" loading="lazy"><div><h3>Nuts Mix</h3><p>A wholesome mix of nuts. Ask us about the selection.</p><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20please%20share%20details%20of%20the%20Nuts%20Mix." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+ </div>
+</section>
 
 <section class="organic-vegetables section" id="dehydrated-vegetables">
   <div class="section-heading">
