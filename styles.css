@@ -176,3 +176,20 @@ footer{background:#173f27;padding:25px 20px;color:#eaf2e5}footer img{width:44px;
 
 /* Certificate image */
 .certificate-card{display:flex;justify-content:center;align-items:center;padding:24px}.certificate-image{display:block;width:min(100%,620px);height:auto;object-fit:contain;border-radius:8px}
+
+
+/* Final GRNZ logo fit: keep the complete logo visible and proportional */
+.site-header{min-height:86px;height:86px;align-items:center}
+.site-header .brand{display:flex;align-items:center;align-self:center;gap:12px;min-width:0;max-width:260px;flex:0 1 auto}
+.site-header .brand img{display:block;flex:0 0 62px;width:62px;height:62px;max-width:62px;max-height:62px;margin:0;padding:0;object-fit:contain;object-position:center;border:0;border-radius:0;background:transparent}
+.site-header .brand span{min-width:0}
+.site-header .brand strong{white-space:nowrap}
+footer img{display:block;flex:0 0 54px;width:54px;height:54px;max-width:54px;max-height:54px;object-fit:contain;object-position:center;border-radius:0;background:transparent}
+@media(max-width:700px){
+ .site-header{height:72px;min-height:72px}
+ .site-header .brand{gap:7px;max-width:180px}
+ .site-header .brand img{flex-basis:48px;width:48px;height:48px;max-width:48px;max-height:48px}
+ .site-header .brand strong{font-size:17px}
+ .site-header .brand small{font-size:6px;letter-spacing:.45px}
+ footer img{flex-basis:44px;width:44px;height:44px;max-width:44px;max-height:44px}
+}
