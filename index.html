@@ -63,74 +63,13 @@ document.addEventListener('DOMContentLoaded',()=>{const card=document.querySelec
 </style>
 
 
-<style id="grnz-salad-plan-alignment">
-/* Subscription cards: consistent columns, spacing and button alignment */
-#subscriptions .subscription-grid {
-  display:grid !important;
-  grid-template-columns:repeat(2,minmax(0,1fr)) !important;
-  align-items:stretch !important;
-  gap:24px !important;
-  max-width:980px !important;
-  margin:0 auto !important;
-}
-#subscriptions .subscription-card {
-  box-sizing:border-box !important;
-  width:100% !important;
-  min-width:0 !important;
-  height:100% !important;
-  margin:0 !important;
-  padding:26px !important;
-  display:flex !important;
-  flex-direction:column !important;
-  align-items:stretch !important;
-  text-align:left !important;
-  border-radius:20px !important;
-}
-#subscriptions .subscription-card h3 {min-height:2.5em; line-height:1.25; margin:8px 0 14px;}
-#subscriptions .subscription-card p {line-height:1.55; margin:0 0 12px;}
-#subscriptions .subscription-card .subscription-price {margin-top:auto !important; padding-top:18px; font-size:1.65rem; font-weight:800;}
-#subscriptions .subscription-card .subscription-button {width:100% !important; min-height:48px; margin-top:14px; white-space:normal; line-height:1.35;}
-#subscriptions .subscription-card.subscription-featured {transform:none !important;}
-#subscriptions .subscription-note {max-width:980px;margin:22px auto 0;text-align:center;}
-@media(max-width:700px){
- #subscriptions .subscription-grid {grid-template-columns:1fr !important;gap:16px !important;padding:0 12px !important;}
- #subscriptions .subscription-card {padding:20px !important;}
- #subscriptions .subscription-card h3 {min-height:0;}
-}
-</style>
 
 
-<style id="grnz-subscription-only-layout">
-#subscriptions .subscription-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:stretch!important;gap:24px!important;max-width:1000px!important;margin:0 auto!important}
-#subscriptions .subscription-card{box-sizing:border-box!important;min-width:0!important;width:100%!important;height:100%!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;padding:24px!important;border-radius:18px!important}
-#subscriptions .subscription-card h3{min-height:2.5em!important;line-height:1.25!important;margin:8px 0 14px!important}
-#subscriptions .subscription-card p{line-height:1.5!important;margin:0 0 12px!important}
-#subscriptions .subscription-card .subscription-price{margin-top:auto!important;padding-top:14px!important;font-size:26px!important}
-#subscriptions .subscription-card .subscription-button{width:100%!important;box-sizing:border-box!important;margin-top:14px!important;white-space:normal!important}
-@media(max-width:700px){#subscriptions .subscription-grid{grid-template-columns:1fr!important;gap:16px!important}#subscriptions .subscription-card{padding:18px!important}}
-</style>
 
 
-<style id="grnz-subscription-alignment-final">
-/* Final alignment for the two remaining salad subscription plans */
-#subscriptions{width:100%;box-sizing:border-box;padding-left:clamp(16px,4vw,48px);padding-right:clamp(16px,4vw,48px)}
-#subscriptions .section-heading{max-width:1000px;margin:0 auto 28px;text-align:center}
-#subscriptions .subscription-grid{width:100%;max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch;box-sizing:border-box;padding:0}
-#subscriptions .subscription-card{width:100%;min-width:0;max-width:none;height:100%;min-height:350px;margin:0;padding:26px;box-sizing:border-box;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;text-align:left;overflow-wrap:anywhere}
-#subscriptions .subscription-card .subscription-kicker{margin:0 0 12px;min-height:1.4em;letter-spacing:.08em;font-weight:700}
-#subscriptions .subscription-card h3{margin:0 0 18px;min-height:2.5em;line-height:1.25;display:flex;align-items:flex-start}
-#subscriptions .subscription-card p{margin:0 0 12px;line-height:1.5}
-#subscriptions .subscription-card .subscription-price{margin-top:auto!important;padding-top:24px;margin-bottom:0;font-size:1.7rem;line-height:1.2}
-#subscriptions .subscription-card .subscription-button{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin:16px 0 0;padding:12px 16px;box-sizing:border-box;text-align:center;white-space:normal;line-height:1.3}
-#subscriptions .subscription-note{max-width:1000px;margin:24px auto 0;text-align:center;line-height:1.5}
-@media(max-width:720px){
- #subscriptions{padding-left:16px;padding-right:16px}
- #subscriptions .subscription-grid{grid-template-columns:minmax(0,1fr);gap:18px}
- #subscriptions .subscription-card{min-height:0;padding:22px}
- #subscriptions .subscription-card h3{min-height:0}
- #subscriptions .subscription-card .subscription-price{margin-top:18px!important;padding-top:8px}
-}
-</style>
+
+
+
 
 
 <style id="grnz-contact-and-actual-product-layout">
@@ -157,14 +96,14 @@ document.addEventListener('DOMContentLoaded',()=>{const card=document.querySelec
 @media(max-width:430px){.grnz-contact-top{font-size:11px;gap:7px;padding:7px 10px}}
 </style>
 
-<style>.powder-visual{min-height:120px;display:grid;place-items:center;background:#f0f7ec;border-radius:14px;font-size:58px;margin-bottom:14px}.dehydrated-powders .vegetable-grid,.organic-vegetables .vegetable-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}.dehydrated-powders .vegetable-card,.organic-vegetables .vegetable-card{padding:18px;border-radius:16px;background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.06)}.dehydrated-powders .vegetable-card .button,.organic-vegetables .vegetable-card .button{display:inline-block;text-align:center;margin-top:10px}@media(max-width:900px){.dehydrated-powders .vegetable-grid,.organic-vegetables .vegetable-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.dehydrated-powders .vegetable-grid,.organic-vegetables .vegetable-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}</style>
+
 </head>
 <body>
 <div class="grnz-contact-top"><a href="tel:7893627547">☎ 7893627547</a><span aria-hidden="true">|</span><a href="mailto:medhgrenz@gmail.com">✉ medhgrenz@gmail.com</a></div>
 <header class="site-header">
  <a class="brand" href="#home" aria-label="GRNZ home"><img src="logo.webp" alt="GRNZ gold logo"><span><strong>GRNZ</strong><small>GO GREENS · GROW GREENS</small></span></a>
  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
- <nav class="nav"><a class="active" href="#home">Home</a><a href="#subscriptions">Subscriptions</a><div class="shop-menu"><a href="#microgreens" class="shop-toggle">Shop <span aria-hidden="true">⌄</span></a><div class="shop-dropdown"><a href="#microgreens">Microgreens</a><a href="#organic-vegetables">Vegetable Powders</a><a href="#microgreen-powders">Microgreen Powders</a></div></div><a href="shipping.html">Shipping</a><a href="#account" id="accountLink">My Account</a></nav>
+ <nav class="nav"><a class="active" href="#home">Home</a><div class="shop-menu"><a href="#microgreens" class="shop-toggle">Shop <span aria-hidden="true">⌄</span></a><div class="shop-dropdown"><a href="#microgreens">Microgreens</a><a href="#dehydrated-vegetables">Dehydrated Lemon &amp; Pudina</a></div></div><a href="shipping.html">Shipping</a><a href="#account" id="accountLink">My Account</a></nav>
  <button class="cart-trigger icon-cart" id="cartTrigger" type="button" aria-label="Open shopping cart"><span aria-hidden="true">♙</span><b class="cart-count-badge" id="cartCount">0</b></button><button class="search-trigger" id="searchTrigger" type="button" aria-label="Search products">⌕</button>
 </header>
 <div class="product-search" id="productSearch" hidden><input id="productSearchInput" type="search" placeholder="Search products…" aria-label="Search products"></div>
@@ -174,85 +113,40 @@ document.addEventListener('DOMContentLoaded',()=>{const card=document.querySelec
    <p class="eyebrow">FRESH · LOCAL · FULL OF LIFE</p>
    <h1>Go Greens.<br><em>Grow Greens.</em></h1>
    <p class="tagline">Small leaves. Big freshness.</p>
-   <p class="hero-description">Bring home fresh microgreens, microgreen powders and dehydrated vegetable powders from GRNZ.</p>
-   <div class="hero-actions"><a class="button" href="#microgreens">Shop microgreens</a><a class="text-link" href="#microgreen-powders">Explore microgreen powders →</a></div>
+   <p class="hero-description">Bring home fresh microgreens and dehydrated lemon and pudina from GRNZ.</p>
+   <div class="hero-actions"><a class="button" href="#microgreens">Shop microgreens</a><a class="text-link" href="#dehydrated-vegetables">Explore dehydrated range →</a></div>
    <div class="hero-pills"><span>🌱 Freshly grown</span><span>🌿 Fresh &amp; nourishing</span><span>🚚 Ask about delivery</span></div>
  </div>
  <div class="hero-art" aria-label="Illustration of a bowl of fresh greens" role="img"><div class="sun-disc"></div><div class="hero-leaf leaf-one"></div><div class="hero-leaf leaf-two"></div><div class="hero-leaf leaf-three"></div><div class="hero-bowl"><span>GRNZ</span><small>FRESH GREENS</small></div><div class="hero-sprout sprout-one">✦</div><div class="hero-sprout sprout-two">✦</div></div>
 </section>
 <section class="microgreens section" id="microgreens">
- <div class="section-heading"><p class="eyebrow">FRESH FROM OUR GROWING SPACE</p><h2>Our Microgreens</h2><p>Tiny Greens. Big Benefits.</p></div>
+ <div class="section-heading"><p class="eyebrow">FRESH FROM OUR GROWING SPACE</p><h2>Fresh Microgreens</h2><p>Tiny Greens. Big Benefits.</p></div>
  <div class="products">
-  <article class="product"><img src="images/radish.jpg" alt="Radish microgreens"><div><h3>Radish</h3><p>Microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Radish Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
-  <article class="product"><img src="images/fenugreek.jpg" alt="Fenugreek microgreens"><div><h3>Fenugreek</h3><p>Microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Fenugreek Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
-  <article class="product"><img src="images/clover.jpg" alt="Clover microgreens"><div><h3>Clover</h3><p>Microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Clover Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
-  <article class="product"><img src="images/alfalfa.jpg" alt="Alfalfa microgreens"><div><h3>Alfalfa</h3><p>Microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Alfalfa Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
-  <article class="product"><img src="images/red-radish.jpg" alt="Red Radish microgreens"><div><h3>Red Radish</h3><p>Microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Red Radish Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
-  <article class="product"><img src="images/sunflower.jpg" alt="Sunflower microgreens"><div><h3>Sunflower</h3><p>Microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Sunflower Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
-  <article class="product"><img src="images/beetroot.jpg" alt="Beetroot microgreens"><div><h3>Beetroot</h3><p>Microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Beetroot Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
-  <article class="product"><img src="images/broccoli.jpg" alt="Broccoli microgreens"><div><h3>Broccoli</h3><p>Microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Broccoli Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
-  <article class="product"><img src="images/yellow-mustard.jpg" alt="Yellow Mustard microgreens"><div><h3>Yellow Mustard</h3><p>Microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Yellow Mustard Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
-  <article class="product"><img src="images/pea-shoots.jpg" alt="Pea Shoots microgreens"><div><h3>Pea Shoots</h3><p>Microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Pea Shoots" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
-  <article class="product"><img src="images/wheatgrass.jpg" alt="Wheatgrass microgreens"><div><h3>Wheatgrass</h3><p>Microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Wheatgrass" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
-  <article class="product"><img src="images/spinach.jpg" alt="Spinach microgreens"><div><h3>Spinach</h3><p>Microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Spinach Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
-  <article class="product"><img src="images/amaranthus.jpg" alt="Amaranthus microgreens"><div><h3>Amaranthus</h3><p>Microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Amaranthus Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
-  <article class="product"><img src="images/white-radish.jpg" alt="White Radish microgreens"><div><h3>White Radish</h3><p>Microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="White Radish Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
-  
+  <article class="product"><img src="wheatgrass.webp" alt="Wheatgrass microgreens" loading="lazy"><div><h3>Wheatgrass</h3><p>Fresh microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose Wheatgrass microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Wheatgrass Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
+  <article class="product"><img src="radish.webp" alt="Red radish microgreens" loading="lazy"><div><h3>Red Radish</h3><p>Fresh microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose Red Radish microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Red Radish Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
+  <article class="product"><img src="https://images.squarespace-cdn.com/content/v1/697e7698fdd0ad78d3c68d6b/bb1b629a-5deb-4171-a68e-318f3f52dd98/China-Rose-Radish-Microgreens-Seeds.png" alt="Pink radish microgreens" loading="lazy"><div><h3>Pink Radish</h3><p>Fresh microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose Pink Radish microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Pink Radish Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
+  <article class="product"><img src="yellow-mustard.webp" alt="Yellow mustard microgreens" loading="lazy"><div><h3>Yellow Mustard</h3><p>Fresh microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose Yellow Mustard microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Yellow Mustard Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
+  <article class="product"><img src="https://data.outofbox.ru/static/i/kn1/3774/wm-1280/private/products/ef/af/efafe3864f70e71622fa6f245f3a616b.png" alt="Pak choi microgreens" loading="lazy"><div><h3>Pak Choi</h3><p>Fresh microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose Pak Choi microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Pak Choi Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
+  <article class="product"><img src="broccoli-microgreens.webp" alt="Broccoli microgreens" loading="lazy"><div><h3>Broccoli</h3><p>Fresh microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose Broccoli microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Broccoli Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
+  <article class="product"><img src="spinach.webp" alt="Spinach microgreens" loading="lazy"><div><h3>Spinach</h3><p>Fresh microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose Spinach microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Spinach Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
+  <article class="product"><img src="https://static.insales-cdn.com/images/products/1/6885/319085285/%D0%BF%D0%BE%D0%B4%D1%81%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D0%B8%D0%BA2.jpg" alt="Sunflower microgreens" loading="lazy"><div><h3>Sunflower</h3><p>Fresh microgreens · 30 g</p><label class="weight-label">Choose weight <select class="microgreen-weight" aria-label="Choose Sunflower microgreens weight"><option value="30" data-price="49">30 g — ₹49</option><option value="60" data-price="98">60 g — ₹98</option><option value="100" data-price="163">100 g — ₹163</option></select></label><p class="product-price">₹49 <span>/ 30 g</span></p><button class="add-cart" type="button" data-product="Sunflower Microgreens" data-price="49" data-quantity="30 g">Add to Cart</button></div></article>
  </div>
 </section>
-<section class="dehydrated-powders section" id="microgreen-powders">
-  <div class="section-heading">
-    <p class="eyebrow">GRNZ MICROGREEN POWDER RANGE</p>
-    <h2>Dehydrated Microgreen Powders</h2>
-    <p>Individual microgreen powders and our dehydrated ABC blend. Ask us about pack sizes and availability.</p>
-  </div>
-  <div class="vegetable-grid">
-    <article class="vegetable-card"><div class="powder-visual" aria-hidden="true">🌱</div><div><h3>Radish Microgreen Powder</h3><p>Made from radish microgreens.</p><p class="vegetable-price"><strong>Price on enquiry</strong></p></div><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20I%27m%20interested%20in%20Radish%20Microgreen%20Powder." target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
-    <article class="vegetable-card"><div class="powder-visual" aria-hidden="true">🥦</div><div><h3>Broccoli Microgreen Powder</h3><p>Made from broccoli microgreens.</p><p class="vegetable-price"><strong>Price on enquiry</strong></p></div><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20I%27m%20interested%20in%20Broccoli%20Microgreen%20Powder." target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
-    <article class="vegetable-card"><div class="powder-visual" aria-hidden="true">🌾</div><div><h3>Wheatgrass Powder</h3><p>Made from fresh wheatgrass.</p><p class="vegetable-price"><strong>Price on enquiry</strong></p></div><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20I%27m%20interested%20in%20Wheatgrass%20Powder." target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
-    <article class="vegetable-card"><div class="powder-visual" aria-hidden="true">🌿</div><div><h3>Yellow Mustard Microgreen Powder</h3><p>Made from yellow mustard microgreens.</p><p class="vegetable-price"><strong>Price on enquiry</strong></p></div><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20I%27m%20interested%20in%20Yellow%20Mustard%20Microgreen%20Powder." target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
-    <article class="vegetable-card"><div class="powder-visual" aria-hidden="true">🌻</div><div><h3>Sunflower Microgreen Powder</h3><p>Made from sunflower microgreens.</p><p class="vegetable-price"><strong>Price on enquiry</strong></p></div><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20I%27m%20interested%20in%20Sunflower%20Microgreen%20Powder." target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
-    <article class="vegetable-card"><div class="powder-visual" aria-hidden="true">🥬</div><div><h3>Spinach Microgreen Powder</h3><p>Made from spinach microgreens.</p><p class="vegetable-price"><strong>Price on enquiry</strong></p></div><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20I%27m%20interested%20in%20Spinach%20Microgreen%20Powder." target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
-    <article class="vegetable-card"><div class="powder-visual" aria-hidden="true">🥕</div><div><h3>Dehydrated ABC Powder</h3><p>A dehydrated blend of apple, beetroot and carrot.</p><p class="vegetable-price"><strong>Price on enquiry</strong></p></div><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20I%27m%20interested%20in%20Dehydrated%20ABC%20Powder." target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
-  </div>
-</section>
 
 
 
-<section class="subscriptions section" id="subscriptions">
-  <div class="section-heading">
-    <p class="eyebrow">FRESHNESS DELIVERED TO YOU</p>
-    <h2>GRNZ Microgreens Subscription</h2>
-    <p>Fresh microgreens delivered weekly.</p>
-  </div>
-  <div class="subscription-grid">
-    <article class="subscription-card">
-      <p class="subscription-kicker">MONTHLY · MICROGREENS</p>
-      <h3>GRNZ Microgreens Subscription</h3>
-      <p class="subscription-price">₹999 <span>/ month</span></p>
-      <ul>
-        <li>100 g fresh microgreens every week</li>
-        <li>A mix of 4 varieties each week</li>
-        <li>Fresh weekly delivery</li>
-        <li>Pause anytime — no long-term commitment</li>
-      </ul>
-      <button class="button subscription-button subscription-add-cart" type="button" data-product="GRNZ Microgreens Monthly Subscription" data-quantity="100 g weekly, 4 varieties per week" data-price="999">SUBSCRIBE — ₹999</button>
-    </article>
-  </div>
-  <p class="subscription-note">Subscriptions are confirmed by GRNZ after delivery location, schedule, and availability are checked.</p>
-</section>
 
-<section class="organic-vegetables section" id="organic-vegetables">
+
+
+<section class="organic-vegetables section" id="dehydrated-vegetables">
   <div class="section-heading">
     <p class="eyebrow">GRNZ DEHYDRATED RANGE</p>
-    <h2>Dehydrated Organic Vegetable Powders</h2>
-    <p>Convenient vegetable powders for everyday cooking. Ask us about pack sizes and availability.</p>
+    <h2>Dehydrated Organic Vegetables</h2>
+    <p>Carefully dehydrated ingredients for convenient everyday use.</p>
   </div>
   <div class="vegetable-grid">
-    <article class="vegetable-card"><div class="powder-visual" aria-hidden="true">🍅</div><div><h3>Tomato Powder</h3><p>Dehydrated tomato for soups, sauces and cooking.</p><p class="vegetable-price"><strong>Price on enquiry</strong></p></div><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20I%27m%20interested%20in%20Tomato%20Powder." target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
-    <article class="vegetable-card"><div class="powder-visual" aria-hidden="true">🥬</div><div><h3>Baby Spinach Powder</h3><p>Dehydrated baby spinach for selected recipes.</p><p class="vegetable-price"><strong>Price on enquiry</strong></p></div><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20I%27m%20interested%20in%20Baby%20Spinach%20Powder." target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
-    <article class="vegetable-card"><div class="powder-visual" aria-hidden="true">🥦</div><div><h3>Broccoli Powder</h3><p>Dehydrated broccoli for soups and cooking.</p><p class="vegetable-price"><strong>Price on enquiry</strong></p></div><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20I%27m%20interested%20in%20Broccoli%20Powder." target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
-    <article class="vegetable-card"><div class="powder-visual" aria-hidden="true">🌿</div><div><h3>Coriander Powder</h3><p>Dehydrated coriander for everyday dishes.</p><p class="vegetable-price"><strong>Price on enquiry</strong></p></div><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20I%27m%20interested%20in%20Coriander%20Powder." target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
+    <article class="vegetable-card"><img src="https://trytoot.com/cdn/shop/products/2440052396.png?v=1698950646&width=1445" alt="Dehydrated lemon slices" loading="lazy"><div><h3>Dehydrated Lemon</h3><p>Dehydrated lemon slices for drinks and cooking.</p><p class="vegetable-price"><strong>Price on enquiry</strong></p></div><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20I%27m%20interested%20in%20Dehydrated%20Lemon." target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
+    <article class="vegetable-card"><img src="https://halfrate.in/cdn/shop/files/09drymintleaves4_1200x1200.jpg?v=1728067837" alt="Dehydrated pudina mint leaves" loading="lazy"><div><h3>Dehydrated Pudina (Mint)</h3><p>Dehydrated mint leaves for chutneys, drinks and cooking.</p><p class="vegetable-price"><strong>Price on enquiry</strong></p></div><a class="button" href="https://wa.me/917893627547?text=Hello%20GRNZ%2C%20I%27m%20interested%20in%20Dehydrated%20Pudina." target="_blank" rel="noopener">Enquire on WhatsApp</a></article>
   </div>
 </section>
 
